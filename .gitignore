@@ -5,4 +5,5 @@ coverage/
 .env
 *.local
 _demo_tmp/
+_ppt_tmp/
 .DS_Store
