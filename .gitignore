@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.netlify/
+.env
+*.local
+_demo_tmp/
+.DS_Store
